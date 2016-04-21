@@ -5,3 +5,19 @@ First command to see which container is working and second one shows history of 
 docker ps
 docker ps -a
 ```
+
+By using first below command you can stop container and second one will remove container:
+```
+docker stop (Container ID)
+docker rm (Container ID)
+```
+
+Below commands show images inside of docker which by using second command you can remove them:
+```
+docker image
+docker image rmi (Container ID)
+```
+
+Now it is time to download an image and run it's container. In this example, you will see how to download and install jupyter container. Totally, Docker has very good [documentary](https://docs.docker.com) and [training](https://training.docker.com/self-paced-training), you can follow it but here I only show some important and briefly information.
+
+1. Find your images by going to [Docker Hub](https://hub.docker.com) and search your image which I search for [Jupyter](https://hub.docker.com/r/jupyter/notebook/)(["The Jupyter Notebook is a web application that allows you to create and share documents that contain live code, equations, visualizations and explanatory text. Uses include: data cleaning and transformation, numerical simulation, statistical modeling, machine learning and much more"](http://jupyter.org)). 
